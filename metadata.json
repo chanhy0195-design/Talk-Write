@@ -1,0 +1,8 @@
+{
+  "name": "说说写写 (Talk & Write) V3",
+  "description": "A neo-brutalist interactive social media post generator using Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
